@@ -1,4 +1,4 @@
-# Tempora – Temperature Converter
+# Temperature Converter – Oasis Infobyte Internship Task 3
 
 Tempora is a modern and responsive temperature conversion web application that allows users to convert values between Celsius, Fahrenheit and Kelvin.
 
